@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-Hey, I'm Furkan, a 21-year-old developer and Mechanical Engineering student. I blend mechanical precision with clean code to build fast, minimal applications and custom software solutions.
+Hey, I'm Furkan, a developer and Mechanical Engineering student. I blend mechanical precision with clean code to build fast, minimal applications and custom software solutions.
 
 My name up there is written by 120 arms, each turning on the end of the one before. On **[turange.vercel.app](https://turange.vercel.app)** you can take some of them away, draw something for them to learn, or take a robot arm by the hand.
 
